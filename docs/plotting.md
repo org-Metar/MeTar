@@ -9,8 +9,8 @@ python scripts/plot_figures.py check fig2g
 python scripts/plot_figures.py check fig3f
 ```
 
-The package includes computational plots and diagram assembly. Laboratory
-figures supplied by the experimental collaborators are not reproduced here.
+The package includes computational plots, diagram assembly and a renderer for
+the supplied measurements in Supplementary Figure 14.
 
 ## Render a figure
 
@@ -68,3 +68,13 @@ inputs listed in the catalog, including prepared tables and native diagrams.
 For scientific calculations and model-to-score reproduction, follow
 [reproduction.md](reproduction.md). Figure rendering uses the supplied source
 results; biological interpretation follows the underlying experiment.
+
+`supp14` renders Supplementary Figure 14 from its committed 50-row source table:
+
+```bash
+python scripts/plot_figures.py check supp14
+python scripts/plot_figures.py render supp14 --output outputs/supp14
+```
+
+The table records fixed-parameter MeTar ranks, HTRF means and two technical
+replicate values per compound. The renderer uses these supplied values.
