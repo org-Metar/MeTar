@@ -214,6 +214,8 @@ def render_supplement(entry: dict, output: Path, assets: Path | None) -> None:
             module.figure3()
         else:
             getattr(module, f"figure{number}")()
+    elif renderer == "supp" and number == 14:
+        module.render_figure14(ROOT / entry["inputs"][0], output)
     elif renderer == "moa":
         # INPUTS was constructed at import time; relocate each selected basename.
         module.INPUTS = {

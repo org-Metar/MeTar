@@ -381,6 +381,19 @@
       ],
       "external_assets": [],
       "scope": "Render the supplied annotated-target-family and MOA composition tables."
+    },
+    {
+      "id": "supp14",
+      "title": "Supplementary Figure 14: MeTar ranking and METTL3/METTL14 HTRF measurements",
+      "renderer": "supp:14",
+      "scripts": [
+        "figures/manuscript/supplementary/supp14_mettl3.py"
+      ],
+      "inputs": [
+        "data/plot_sources/supplementary/biology/s14/mettl3_screened_compounds.tsv"
+      ],
+      "external_assets": [],
+      "scope": "Render fixed-parameter MeTar ranks and supplied HTRF means and two technical replicate values for 50 screened compounds. Does not reproduce the biochemical experiment or rerun inference."
     }
   ]
 }
